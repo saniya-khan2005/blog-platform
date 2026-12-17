@@ -2,7 +2,7 @@
 
 A full-stack blog platform where users can sign up, log in, write posts with images, and comment on each other's stories. Built to practice real-world backend skills: authentication, a relational database, protected APIs, and ownership-based permissions.
 
-🔗 **Live Demo:** Coming soon
+## 🌐 Live Demo: https://blog-platform-1-2ijk.onrender.com
 
 ---
 
